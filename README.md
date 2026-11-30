@@ -75,7 +75,7 @@ Multi-Plane Display is a D.I.Y volumetric display system that adds depth to trad
 - 250 mm CSI cable  https://a.co/d/1fIMcX2
 
 # Construction
-I recommend printing the display using black PLA, which will absorb spill light and improve display contrast. I like to sand, prime, and paint the enclosure for aesthetic purposes, but this is not necessary for display functionality. Use a high-strength glue or epoxy to adhere the enclosure, base, and cap together.
+Print each of the 4 parts kept in the "STLs" folder. I recommend printing the display using black PLA, which will absorb spill light and improve display contrast. I like to sand, prime, and paint the enclosure for aesthetic purposes, but this is not necessary for display functionality. Use a high-strength glue or epoxy to adhere the enclosure, base, and cap together.
 
 Follow the cooling fan's instructions to attach it to the Raspberry Pi, then use 4 M2.5 screws to attach the Pi to the back of the Waveshare display.
 
