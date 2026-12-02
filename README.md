@@ -5,7 +5,7 @@ https://github.com/user-attachments/assets/6ad0dfff-ffce-4bc0-a5d7-d283fe882f0c
 
 
 # How does it work?
-Multi-Plane Display is a D.I.Y volumetric display system that adds depth to traditional photos and displays 3d models in full glasses free 3D.
+Multi-Plane Display is a D.I.Y volumetric display system that adds depth to traditional photos and displays 3d models in full glasses free 3D. Inspired by the "multiplane camera" of Disney animation fame, the display uses stacked Pepper's Ghost Illusions to create a series of transparent displays. These layers are made to appear as continuous depth through a bespoke image processing pipeline.
 
 <p align="center">
   <img src="artifacts/diagram.png" width="800">
